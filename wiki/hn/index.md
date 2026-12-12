@@ -4,6 +4,7 @@ Daily digests of CS/data science discussions from HackerNews.
 
 ## 2026-12
 
+- [2026-12-11](2026-12-11.md)
 - [2026-12-10](2026-12-10.md)
 - [2026-12-08](2026-12-08.md)
 - [2026-12-07](2026-12-07.md)
