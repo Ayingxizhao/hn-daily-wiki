@@ -7,6 +7,10 @@ Daily digests of CS/data science discussions from HackerNews.
 - [Week ending 2026-12-27](weekly/2026-12-27.md)
 - [Week ending 2026-12-20](weekly/2026-12-20.md)
 
+## 2027-01
+
+- [2027-01-01](2027-01-01.md)
+
 ## 2026-12
 
 - [2026-12-31](2026-12-31.md)
